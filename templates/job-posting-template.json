@@ -1,0 +1,25 @@
+{
+  "title": "Registered Nurse - ICU",
+  "category": "nursing",
+  "employment_type": "locum",
+  "location": {
+    "city": "",
+    "state": "",
+    "mode": "onsite"
+  },
+  "shift": {
+    "type": "night",
+    "hours_per_week": 36
+  },
+  "duration_weeks": 13,
+  "start_date": "YYYY-MM-DD",
+  "pay_range": {
+    "min": 0,
+    "max": 0,
+    "currency": "USD"
+  },
+  "required_credentials": [],
+  "required_skills": [],
+  "job_description": "",
+  "status": "draft"
+}
